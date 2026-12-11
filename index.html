@@ -111,7 +111,11 @@ img, video { max-width: 100%; height: auto; display: block; }
 .hero__media { position: relative; width: min(100%, calc((100svh - 220px) * 0.8)); max-width: 620px; aspect-ratio: 4 / 5; }
 .hero__media .photo { height: 100%; }
 .hero__media video { box-shadow: var(--shadow-card); }
-.pause { position: absolute; right: var(--space-md); bottom: var(--space-md); min-height: 44px; padding: 0 var(--space-md); border-radius: var(--radius-pill); border: 0; background: color-mix(in oklab, var(--color-paper) 85%, transparent); color: var(--color-ink); font-size: var(--text-sm); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.hero__controls { position: absolute; right: var(--space-md); bottom: var(--space-md); display: flex; gap: var(--space-xs); }
+.sound { display: inline-flex; align-items: center; gap: var(--space-xs); background: var(--color-gold) !important; color: var(--color-night) !important; font-weight: 500; }
+.sound svg { width: 18px; height: 18px; }
+.sound[aria-pressed="false"] .w, .sound[aria-pressed="true"] .x { display: none; }
+.pause { min-height: 44px; padding: 0 var(--space-md); border-radius: var(--radius-pill); border: 0; background: color-mix(in oklab, var(--color-paper) 85%, transparent); color: var(--color-ink); font-size: var(--text-sm); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
 .pause:hover { background: var(--color-paper); }
 @media (max-width: 60rem) {
   .hero .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); min-height: 0; }
@@ -122,7 +126,7 @@ img, video { max-width: 100%; height: auto; display: block; }
   <div class="container">
     <div class="hero__text">
       <h1>Cocina auténtica con alma gourmet</h1>
-      <p class="lead">Almuerzos y cenas entre plantas y luz baja, en San Pedro Sula.</p>
+      <p class="lead">Un refugio gastronómico en San Pedro Sula, donde cada visita se vuelve una ocasión especial.</p>
       <div class="hero__actions">
         <a class="btn btn--primary" href="#reservar">Reservar mesa</a>
         <a class="btn btn--ghost" href="#carta">Ver la carta</a>
@@ -130,9 +134,9 @@ img, video { max-width: 100%; height: auto; display: block; }
     </div>
     <div class="hero__media">
       <figure class="photo">
-        <video id="cocina" src="cocina.mp4" poster="cocina.jpg" autoplay muted loop playsinline width="720" height="900" aria-label="El chef termina un plato fuerte en la cocina de Paladar & Sentidos"></video>
+        <video id="hero-video" src="cocina-sonido.mp4" poster="cocina-sonido.jpg" autoplay muted loop playsinline width="720" height="900" aria-label="El chef prepara y flamea un plato en la cocina de Paladar & Sentidos"></video>
       </figure>
-      <button class="pause" type="button" aria-pressed="false" data-pause>Pausar video</button>
+      <div class="hero__controls"><button class="pause sound" type="button" aria-pressed="false" data-sound><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/><path class="x" d="m22 9-6 6M16 9l6 6"/></svg><span>Activar sonido</span></button><button class="pause" type="button" aria-pressed="false" data-pause>Pausar video</button></div>
     </div>
   </div>
 </section>
@@ -185,9 +189,9 @@ img, video { max-width: 100%; height: auto; display: block; }
       <h2 id="cocina-t">El arte de cocinar con alma</h2>
       <p class="lead">Ingredientes frescos, técnica cuidada y cada plato terminado al momento, solo para tu mesa.</p>
       <ul class="facts">
-        <li><span>Almuerzo</span><span>martes a domingo</span></li>
-        <li><span>Cena</span><span>martes a sábado</span></li>
-        <li><span>Menú degustación</span><span>siete tiempos</span></li>
+        <li><span>Almuerzo</span><span>Martes a domingo<br>12:00 a 3:00 p.&#8239;m.</span></li>
+        <li><span>Cena</span><span>Martes a sábado<br>6:00 a 10:00 p.&#8239;m.</span></li>
+        <li><span>Menú degustación</span><span>Siete tiempos</span></li>
       </ul>
     </div>
     <figure class="photo">
@@ -203,7 +207,7 @@ img, video { max-width: 100%; height: auto; display: block; }
 .rail-nav button { width: 48px; height: 48px; border-radius: var(--radius-pill); border: 0; background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-muted); cursor: pointer; display: grid; place-items: center; transition: box-shadow var(--dur-short) var(--ease-out); }
 .rail-nav button:hover { box-shadow: inset 0 0 0 var(--rule-hair) var(--color-ink); }
 .rail-nav svg { width: 20px; height: 20px; }
-.rail { display: flex; gap: var(--gap-columns); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-inline: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); scroll-padding-inline: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); }
+.rail { display: flex; gap: var(--gap-columns); overflow-x: auto; scrollbar-width: none; padding-inline: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); scroll-padding-inline: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); }
 .rail::-webkit-scrollbar { display: none; }
 .rail .photo { flex: 0 0 clamp(250px, 27vw, 380px); min-width: 0; scroll-snap-align: start; }
 .rail .photo img { aspect-ratio: 4 / 5; height: auto; }
@@ -253,7 +257,7 @@ img, video { max-width: 100%; height: auto; display: block; }
     </div>
     <div class="reels__grid">
       <figure class="reel"><video src="reel-costillas.mp4" poster="reel-costillas.jpg" preload="none" playsinline width="720" height="1280" aria-label="El chef prepara y emplata en la cocina"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: El chef prepara y emplata en la cocina"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
-      <figure class="reel"><video src="reel-puntas.mp4" poster="reel-puntas.jpg" preload="none" playsinline width="720" height="1280" aria-label="Un plato flameado al momento en la cocina"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: Un plato flameado al momento en la cocina"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
+      <figure class="reel"><video src="reel-graduacion.mp4" poster="reel-graduacion.jpg" preload="none" playsinline width="720" height="1280" aria-label="Una graduación celebrada en el salón"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: Una graduación celebrada en el salón"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
       <figure class="reel"><video src="reel-ceviche.mp4" poster="reel-ceviche.jpg" preload="none" playsinline width="720" height="1280" aria-label="Una comensal disfruta su plato en el salón"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: Una comensal disfruta su plato en el salón"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
     </div>
   </div>
@@ -263,7 +267,7 @@ document.querySelectorAll('.reel').forEach((fig) => {
   const v = fig.querySelector('video'), b = fig.querySelector('.reel__play');
   b.addEventListener('click', () => {
     document.querySelectorAll('.reel video').forEach((o) => { if (o !== v) o.pause(); });
-    v.muted = false; v.controls = true; fig.classList.add('is-playing'); v.play();
+    v.muted = false; v.controls = true; fig.classList.add('is-playing'); v.play(); window.__heroMute && window.__heroMute();
   });
   v.addEventListener('play', () => { document.querySelectorAll('.reel video').forEach((o) => { if (o !== v) o.pause(); }); });
 });
@@ -271,28 +275,27 @@ document.querySelectorAll('.reel').forEach((fig) => {
 
 <style>
 .occasions { padding-top: var(--section-gap-l); }
-.occasions .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); align-items: start; }
-.occasions h2 { position: sticky; top: 120px; }
-.rows { list-style: none; margin: 0; padding: 0; border-top: var(--rule-hair) solid var(--color-rule); }
-.rows li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) auto; gap: var(--space-lg); align-items: baseline; padding-block: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule); }
-.rows h3 { font-size: clamp(1.625rem, 1.2vw + 1.1rem, 2.25rem); }
-.rows p { color: var(--color-ink-2); }
-.rows a { font-size: var(--text-sm); font-weight: 500; color: var(--color-gold-deep); white-space: nowrap; text-decoration-color: color-mix(in oklab, var(--color-gold-deep) 40%, transparent); transition: text-decoration-color var(--dur-short) var(--ease-out); }
-.rows a:hover { text-decoration-color: var(--color-gold-deep); }
-@media (max-width: 60rem) {
-  .occasions .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
-  .occasions h2 { position: static; }
-  .rows li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); padding-block: var(--space-lg); }
-}
+.occasions__head { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
+.occ-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.occ { display: grid; grid-template-rows: auto auto 1fr auto; gap: var(--space-sm); }
+.occ img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-card); margin-bottom: var(--space-sm); }
+.occ h3 { font-size: clamp(1.5rem, 1vw + 1.1rem, 2rem); }
+.occ p { color: var(--color-ink-2); }
+.occ .btn { justify-self: start; min-height: 44px; margin-top: var(--space-xs); }
+@media (max-width: 70rem) { .occ-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-2xl); } }
+@media (max-width: 40rem) { .occ-grid { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <section class="occasions" id="celebraciones" aria-labelledby="celebra-t">
   <div class="container">
-    <h2 id="celebra-t">Para las noches que se celebran</h2>
-    <ul class="rows">
-      <li><h3>Cumpleaños y aniversarios</h3><p>Cuéntanos qué celebras.</p><a href="#reservar">Reservar<span class="visually-hidden"> para cumpleaños o aniversario</span></a></li>
-      <li><h3>Graduaciones</h3><p>Cena para la familia del graduado.</p><a href="#eventos">Cotizar<span class="visually-hidden"> una graduación</span></a></li>
-      <li><h3>Menú degustación</h3><p>Siete tiempos para una noche sin prisa.</p><a class="wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero información del menú degustación de siete tiempos.">Preguntar<span class="visually-hidden"> por el menú degustación</span></a></li>
-      <li><h3>Menú navideño</h3><p>En el salón o para llevar.</p><a class="wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero cotizar el menú navideño.">Cotizar<span class="visually-hidden"> el menú navideño</span></a></li>
+    <div class="occasions__head">
+      <h2 id="celebra-t">Para las noches que se celebran</h2>
+      <p class="lead">Cada fecha importante merece una mesa a la altura. Nosotros nos encargamos del resto.</p>
+    </div>
+    <ul class="occ-grid">
+      <li class="occ"><img src="o-cumple.jpg" alt="Una invitada sonríe emocionada durante una celebración en el salón" width="900" height="1125" loading="lazy"><h3>Cumpleaños y aniversarios</h3><p>Cuéntanos qué celebras y preparamos tu mesa para la ocasión.</p><a class="btn btn--primary" href="#reservar">Reservar<span class="visually-hidden"> para cumpleaños o aniversario</span></a></li>
+      <li class="occ"><img src="o-graduacion.jpg" alt="Una graduada abraza a su padre en el salón" width="900" height="1125" loading="lazy"><h3>Graduaciones</h3><p>Una cena memorable para celebrar en familia el gran logro.</p><a class="btn btn--primary" href="#eventos">Cotizar<span class="visually-hidden"> una graduación</span></a></li>
+      <li class="occ"><img src="degustacion.jpg" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy"><h3>Menú degustación</h3><p>Siete tiempos para una noche sin prisa.</p><a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero reservar el menú degustación de siete tiempos.">Reservar<span class="visually-hidden"> el menú degustación</span></a></li>
+      <li class="occ"><img src="o-navidad.jpg" alt="Un grupo comparte la cena en una mesa del salón" width="900" height="1125" loading="lazy"><h3>Menú navideño</h3><p>Celebra en nuestro salón o llévalo a tu mesa en casa.</p><a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero cotizar el menú navideño.">Cotizar<span class="visually-hidden"> el menú navideño</span></a></li>
     </ul>
   </div>
 </section>
@@ -383,7 +386,11 @@ document.querySelectorAll('.reel').forEach((fig) => {
 .hours td { color: var(--color-ink-2); text-align: right; }
 .hours tr.is-today th { color: var(--color-gold-deep); font-weight: 500; }
 .status { min-height: 1.55em; color: var(--color-muted); font-size: var(--text-sm); }
-.address { display: grid; gap: var(--space-xs); }
+.contact { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-md); }
+.contact li { display: flex; align-items: center; gap: var(--space-sm); }
+.contact svg { flex: none; width: 22px; height: 22px; color: var(--color-gold-deep); }
+.contact a { text-decoration-color: color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.contact a:hover { text-decoration-color: var(--color-ink); }
 .booking { background: var(--color-paper-2); border-radius: var(--radius-card); padding: var(--space-xl); display: grid; gap: var(--space-lg); }
 .booking h3 { font-size: var(--text-section); line-height: 1; }
 .booking .row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-md); }
@@ -396,7 +403,7 @@ document.querySelectorAll('.reel').forEach((fig) => {
 <section class="visit" id="reservar" aria-labelledby="visita-t">
   <div class="container">
     <div class="visit__info">
-      <h2 id="visita-t">Te esperamos en la 13 Avenida</h2>
+      <h2 id="visita-t">Te esperamos en la 13 avenida</h2>
       <div>
         <table class="hours">
           <caption class="visually-hidden">Horario de atención</caption>
@@ -408,11 +415,12 @@ document.querySelectorAll('.reel').forEach((fig) => {
         </table>
         <p class="status" id="status" role="status"></p>
       </div>
-      <div class="address">
-        <p>13 Avenida NO, 21102, San Pedro Sula</p>
-        <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurante%20Paladar%20y%20Sentidos&amp;destination_place_id=ChIJA_5_dABbZo8RdHKv2JKLi1k">Cómo llegar en Google Maps</a></p>
-        <p>Teléfono y WhatsApp: <a href="tel:+50488218863">8821-8863</a></p>
-      </div>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>13 avenida NO, 21102, San Pedro Sula</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurante%20Paladar%20y%20Sentidos&amp;destination_place_id=ChIJA_5_dABbZo8RdHKv2JKLi1k">Cómo llegar en Google Maps</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+50488218863">Llamar al 8821-8863</a></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12C2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg><a class="wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero hacer una consulta en Paladar & Sentidos.">Escribir por WhatsApp</a></li>
+      </ul>
     </div>
 
     <form class="booking" id="booking" novalidate>
@@ -581,11 +589,41 @@ document.querySelectorAll('.reel').forEach((fig) => {
   q.addEventListener('submit', (e) => e.preventDefault());
   buildQuote();
 
-  // Video
-  const v = document.getElementById('cocina'), btn = document.querySelector('[data-pause]');
+  // Video con sonido
+  const v = document.getElementById('hero-video'), btn = document.querySelector('[data-pause]'), snd = document.querySelector('[data-sound]');
   const setPaused = (paused) => { if (paused) v.pause(); else v.play().catch(() => {}); btn.setAttribute('aria-pressed', String(paused)); btn.textContent = paused ? 'Reproducir video' : 'Pausar video'; };
+  const setSound = (on) => { v.muted = !on; snd.setAttribute('aria-pressed', String(on)); snd.querySelector('span').textContent = on ? 'Silenciar' : 'Activar sonido'; if (on) setPaused(false); };
+  window.__heroMute = () => setSound(false);
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) setPaused(true);
+  else { v.muted = false; v.play().then(() => setSound(true)).catch(() => { v.muted = true; v.play().catch(() => {}); }); }
   btn.addEventListener('click', () => setPaused(!v.paused));
+  snd.addEventListener('click', (e) => { e.stopPropagation(); setSound(v.muted); });
+  // Al primer toque en la página, el video de portada se escucha (si sigue a la vista)
+  let heroSeen = true; new IntersectionObserver(([en]) => { heroSeen = en.isIntersecting; if (!heroSeen && !v.muted) setSound(false); }).observe(v);
+  const firstTouch = (e) => { if (e.target.closest('.reel, [data-pause], [data-sound]')) return; if (heroSeen && v.muted && !v.paused) setSound(true); };
+  document.addEventListener('pointerdown', firstTouch, { once: true });
+
+  // Carrusel en movimiento lento
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const originals = [...rail.children];
+    originals.forEach((el) => { const c = el.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.querySelector('img').alt = ''; rail.appendChild(c); });
+    let pos = rail.scrollLeft, hold = false, visible = false, last = 0, resumeT;
+    const loopW = () => originals[originals.length - 1].nextElementSibling.offsetLeft - originals[0].offsetLeft;
+    const pause = () => { hold = true; clearTimeout(resumeT); };
+    const resume = (ms = 2500) => { clearTimeout(resumeT); resumeT = setTimeout(() => { pos = rail.scrollLeft; hold = false; }, ms); };
+    rail.addEventListener('pointerenter', pause); rail.addEventListener('pointerleave', () => resume(600));
+    rail.addEventListener('touchstart', pause, { passive: true }); rail.addEventListener('touchend', () => resume());
+    rail.addEventListener('focusin', pause); rail.addEventListener('focusout', () => resume());
+    document.querySelectorAll('[data-rail]').forEach((b) => b.addEventListener('click', () => { pause(); resume(3000); }));
+    new IntersectionObserver(([en]) => { visible = en.isIntersecting; pos = rail.scrollLeft; }).observe(rail);
+    const tick = (t) => {
+      const dt = Math.min(64, t - (last || t)); last = t;
+      if (visible && !hold) { pos += dt * 0.035; const w = loopW(); if (pos >= w) pos -= w; rail.scrollLeft = pos; }
+      else if (rail.scrollLeft >= loopW()) rail.scrollLeft -= loopW();
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
 }
 </script>
 </body>
