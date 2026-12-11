@@ -3,9 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paladar &amp; Sentidos</title>
+<title>Paladar &amp; Sentidos | Restaurante gourmet en San Pedro Sula</title>
 <meta name="claude:search" content="Sitio web de un restaurante gourmet en San Pedro Sula, Honduras: carta por almuerzo, cena y degustación, galería de platos, celebraciones, cotizador de eventos, reseñas y reservas por WhatsApp. Página clara en marfil, café espresso y dorado, con video de la cocina y fotos de los platos. Landing de restaurante fino, sitio de reservas.">
-<meta name="description" content="Restaurante en San Pedro Sula. Cocina auténtica con esencia gourmet, celebraciones y eventos privados. Reserva tu mesa por WhatsApp al 8821-8863.">
+<meta name="description" content="Restaurante gourmet en San Pedro Sula para almuerzos, cenas, menú degustación de siete tiempos, celebraciones y eventos privados. Reserva tu mesa por WhatsApp al 8821-8863.">
+<link rel="canonical" href="https://jrzelaya72-cyber.github.io/paladar-y-sentidos/">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="es_HN">
+<meta property="og:site_name" content="Paladar &amp; Sentidos">
+<meta property="og:title" content="Paladar &amp; Sentidos | Restaurante gourmet en San Pedro Sula">
+<meta property="og:description" content="Hay sabores que se disfrutan y experiencias que se recuerdan. Almuerzos, cenas, menú degustación y celebraciones en San Pedro Sula.">
+<meta property="og:url" content="https://jrzelaya72-cyber.github.io/paladar-y-sentidos/">
+<meta property="og:image" content="https://jrzelaya72-cyber.github.io/paladar-y-sentidos/og-paladar-y-sentidos.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Comensales durante un evento en el salón de Paladar &amp; Sentidos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f8f4ec">
+<link rel="preload" href="cocina-sonido.webp" as="image" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Paladar & Sentidos",
+  "url": "https://jrzelaya72-cyber.github.io/paladar-y-sentidos/",
+  "image": "https://jrzelaya72-cyber.github.io/paladar-y-sentidos/og-paladar-y-sentidos.jpg",
+  "logo": "https://jrzelaya72-cyber.github.io/paladar-y-sentidos/logo.webp",
+  "telephone": "+504 8821-8863",
+  "address": { "@type": "PostalAddress", "streetAddress": "13 avenida NO", "postalCode": "21102", "addressLocality": "San Pedro Sula", "addressRegion": "Cortés", "addressCountry": "HN" },
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJA_5_dABbZo8RdHKv2JKLi1k",
+  "acceptsReservations": true,
+  "sameAs": ["https://www.instagram.com/paladarysentidos/"],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "12:00", "closes": "15:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "18:00", "closes": "22:00" }
+  ]
+}
+</script>
 <link rel="preload" href="cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Hallmark · shape: Long Table (book anatomy, carta first) · genre: atmospheric · theme: Kiln, bisque colourway (picked for brand fit; client asked for a lighter page) · job: book · draw: manual
@@ -23,9 +56,14 @@
 :root {
   color-scheme: light;
   --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
-  --text-sm: 0.875rem; --text-md: 1.0625rem;
-  --text-display: clamp(3rem, 5.4vw + 1rem, 5.75rem);
-  --text-section: clamp(2.25rem, 2.8vw + 1rem, 3.75rem); --text-title: clamp(1.375rem, 0.75vw + 1rem, 1.75rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  /* Escala responsive: móvil → escritorio */
+  --text-sm: clamp(0.875rem, 0.1vw + 0.85rem, 1rem);        /* 14–15 → 15–16 px */
+  --text-md: clamp(1rem, 0.2vw + 0.95rem, 1.1875rem);         /* 16–17 → 18–19 px */
+  --text-btn: clamp(1rem, 0.08vw + 0.98rem, 1.0625rem);       /* 16 → 17 px */
+  --text-display: clamp(2.5rem, 2.6vw + 1.75rem, 4.375rem);   /* 40–46 → 64–70 px */
+  --text-section: clamp(2.125rem, 1.9vw + 1.6rem, 3.625rem);  /* 34–40 → 48–58 px */
+  --text-title: clamp(1.5rem, 0.55vw + 1.3rem, 2rem);         /* 24–28 → 28–32 px */
+  --text-lead: clamp(1.0625rem, 0.25vw + 1rem, 1.1875rem);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-short: 220ms;
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --color-paper: oklch(97% 0.012 85); --color-paper-2: oklch(93.5% 0.018 80);
@@ -43,20 +81,24 @@
 *, *::before, *::after { box-sizing: border-box; }
 html, body { overflow-x: clip; }
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
-body { margin: 0; background: var(--color-paper); color: var(--color-ink); caret-color: var(--color-gold-deep); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); caret-color: var(--color-gold-deep); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.65; -webkit-font-smoothing: antialiased; }
 ::selection { background: color-mix(in oklab, var(--color-gold) 45%, transparent); }
 :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
-h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.02; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
-h1 { max-width: 14ch; font-size: var(--text-display); }
-h2 { max-width: 18ch; font-size: var(--text-section); }
-h3 { font-size: var(--text-title); line-height: 1.15; }
-p { margin: 0; text-wrap: pretty; }
-.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 42ch; color: var(--color-ink-2); }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); line-height: 1.08; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 17ch; font-size: var(--text-display); }
+h1 .line { display: block; }
+h1 .line + .line { color: var(--color-gold-deep); }
+h2 { max-width: 26ch; font-size: var(--text-section); }
+[hidden] { display: none !important; }
+h3 { font-size: var(--text-title); line-height: 1.12; }
+.eyebrow { font-size: var(--text-sm); font-weight: 500; letter-spacing: 0.04em; color: var(--color-gold-deep); }
+p { margin: 0; text-wrap: pretty; max-width: 62ch; }
+.lead { font-size: var(--text-lead); line-height: 1.6; max-width: 52ch; color: var(--color-ink-2); }
 img, video { max-width: 100%; height: auto; display: block; }
 .container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); font-weight: 500; text-decoration: none; white-space: nowrap; border: 0; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); font-size: var(--text-btn); font-weight: 500; text-decoration: none; white-space: nowrap; border: 0; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
 .btn:focus-visible { transition: none; }
 .btn:active { transform: scale(0.98); }
 .btn--primary { background: var(--color-primary); color: var(--color-primary-ink); }
@@ -67,8 +109,6 @@ img, video { max-width: 100%; height: auto; display: block; }
 .btn--gold:hover { background: var(--color-gold-hover); }
 .photo { margin: 0; }
 .photo img, .photo video { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-card); }
-.photo figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
-.fill { display: inline-block; padding: var(--space-2xs) var(--space-sm); border: 1px dashed var(--color-muted); border-radius: 6px; color: var(--color-muted); }
 @media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
 @media (max-width: 40rem) { :root { --gutter: 18px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
@@ -86,29 +126,63 @@ img, video { max-width: 100%; height: auto; display: block; }
 .nav__links a:not(.btn) { color: var(--color-ink-2); text-decoration: none; font-size: var(--text-sm); transition: color var(--dur-short) var(--ease-out); }
 .nav__links a:not(.btn):hover { color: var(--color-ink); }
 .nav .btn { min-height: 44px; }
-@media (max-width: 60rem) { .nav__links a:not(.btn) { display: none; } .wordmark { font-size: 1.375rem; } }
+.wordmark { white-space: nowrap; }
+.nav__toggle { display: none; width: 44px; height: 44px; border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); cursor: pointer; place-items: center; }
+.nav__toggle svg { width: 24px; height: 24px; }
+.nav__toggle .x, .nav__toggle[aria-expanded="true"] .bars { display: none; }
+.nav__toggle[aria-expanded="true"] .x { display: block; }
+.nav__end { display: flex; align-items: center; gap: var(--space-xs); }
+@media (min-width: 72.01rem) { .nav__end { display: none; } }
+@media (max-width: 72rem) {
+  .wordmark { font-size: 1.25rem; }
+  .wordmark__badge { width: 40px; height: 40px; }
+  .nav__toggle { display: grid; }
+  .nav__links { position: absolute; inset: 100% 0 auto; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: var(--space-xs) var(--gutter) var(--space-lg); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); box-shadow: 0 24px 40px -32px oklch(22% 0.03 45 / 0.5); }
+  .nav__links.is-open { display: flex; }
+  .nav__links a:not(.btn) { font-size: var(--text-md); padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+  .nav__links .btn { display: none; }
+}
+@media (max-width: 40rem) { .nav__end .btn { display: none; } }
+.dock { display: none; }
+@media (max-width: 60rem) {
+  .dock { position: fixed; z-index: 250; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-xs); padding: var(--space-xs) var(--gutter) calc(var(--space-xs) + env(safe-area-inset-bottom)); background: color-mix(in oklab, var(--color-paper) 96%, transparent); border-top: var(--rule-hair) solid var(--color-rule); transition: transform var(--dur-short) var(--ease-out); }
+  .dock .btn { min-height: 48px; padding-inline: var(--space-sm); gap: var(--space-xs); }
+  .dock svg { width: 18px; height: 18px; flex: none; }
+  .dock.is-hidden { transform: translateY(110%); }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+}
 </style>
 <header class="nav">
   <div class="container">
     <a class="wordmark" href="#inicio"><span class="wordmark__badge"><img src="logo-icon.webp" alt="" width="40" height="39"></span>Paladar &amp; Sentidos</a>
-    <nav class="nav__links" aria-label="Principal">
+    <nav class="nav__links" id="nav-links" aria-label="Principal">
       <a href="#carta">Carta</a>
       <a href="#galeria">Galería</a>
       <a href="#videos">Videos</a>
       <a href="#celebraciones">Celebraciones</a>
       <a href="#eventos">Eventos</a>
-      <a class="btn btn--primary" href="#reservar">Reservar</a>
+      <a href="#reservar">Ubicación</a>
+      <a class="btn btn--primary" href="#reservar">Reservar mi mesa</a>
     </nav>
+    <div class="nav__end">
+      <a class="btn btn--primary" href="#reservar">Reservar</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
   </div>
 </header>
+<nav class="dock" id="dock" aria-label="Acceso rápido">
+  <a class="btn btn--ghost wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo reservar una mesa en Paladar &amp; Sentidos. Me gustaría conocer la disponibilidad."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12C2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>WhatsApp</a>
+  <a class="btn btn--primary" href="#reservar">Reservar mi mesa</a>
+</nav>
 
 <main>
 <style>
 .hero { padding-block: var(--space-2xl); }
-.hero .container { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-3xl); align-items: center; min-height: calc(100svh - 76px - var(--space-2xl) * 2); }
+.hero .container { display: grid; grid-template-columns: minmax(calc(var(--text-display) * 12.5), 1fr) minmax(300px, 460px); gap: 48px; align-items: center; min-height: calc(100svh - 76px - var(--space-2xl) * 2); }
 .hero__text { display: grid; gap: var(--space-lg); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-md); }
-.hero__media { position: relative; width: min(100%, calc((100svh - 220px) * 0.8)); max-width: 620px; aspect-ratio: 4 / 5; }
+.hero h1 { max-width: none; }
+.hero__media { position: relative; width: min(100%, calc((100svh - 220px) * 0.8)); justify-self: end; aspect-ratio: 4 / 5; }
 .hero__media .photo { height: 100%; }
 .hero__media video { box-shadow: var(--shadow-card); }
 .hero__controls { position: absolute; right: var(--space-md); bottom: var(--space-md); display: flex; gap: var(--space-xs); }
@@ -117,24 +191,26 @@ img, video { max-width: 100%; height: auto; display: block; }
 .sound[aria-pressed="false"] .w, .sound[aria-pressed="true"] .x { display: none; }
 .pause { min-height: 44px; padding: 0 var(--space-md); border-radius: var(--radius-pill); border: 0; background: color-mix(in oklab, var(--color-paper) 85%, transparent); color: var(--color-ink); font-size: var(--text-sm); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
 .pause:hover { background: var(--color-paper); }
-@media (max-width: 60rem) {
+@media (max-width: 77rem) {
   .hero .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); min-height: 0; }
-  .hero__media { width: 100%; max-width: none; }
+  .hero__media { width: 100%; max-width: 560px; justify-self: start; }
 }
+@media (max-width: 40rem) { .hero__media { max-width: none; } }
 </style>
 <section class="hero" id="inicio">
   <div class="container">
     <div class="hero__text">
-      <h1>Cocina auténtica con alma gourmet</h1>
-      <p class="lead">Un refugio gastronómico en San Pedro Sula, donde cada visita se vuelve una ocasión especial.</p>
+      <p class="eyebrow">Restaurante gourmet en San Pedro Sula</p>
+      <h1><span class="line">Hay sabores que se disfrutan.</span> <span class="line">Y experiencias que se recuerdan.</span></h1>
+      <p class="lead">En Paladar &amp; Sentidos, cada detalle se une para ofrecerte una experiencia gastronómica especial: cocina, ambiente y atención pensados para disfrutar sin prisa.</p>
       <div class="hero__actions">
-        <a class="btn btn--primary" href="#reservar">Reservar mesa</a>
-        <a class="btn btn--ghost" href="#carta">Ver la carta</a>
+        <a class="btn btn--primary" href="#reservar">Reservar mi mesa</a>
+        <a class="btn btn--ghost" href="#carta">Descubrir nuestra carta</a>
       </div>
     </div>
     <div class="hero__media">
       <figure class="photo">
-        <video id="hero-video" src="cocina-sonido.mp4" poster="cocina-sonido.jpg" autoplay muted loop playsinline width="720" height="900" aria-label="El chef prepara y flamea un plato en la cocina de Paladar & Sentidos"></video>
+        <video id="hero-video" src="cocina-sonido.mp4" poster="cocina-sonido.webp" autoplay muted loop playsinline preload="auto" width="720" height="900" aria-label="El chef prepara y flamea un plato en la cocina de Paladar & Sentidos"></video>
       </figure>
       <div class="hero__controls"><button class="pause sound" type="button" aria-pressed="false" data-sound><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/><path class="x" d="m22 9-6 6M16 9l6 6"/></svg><span>Activar sonido</span></button><button class="pause" type="button" aria-pressed="false" data-pause>Pausar video</button></div>
     </div>
@@ -145,6 +221,7 @@ img, video { max-width: 100%; height: auto; display: block; }
 .carta { padding-top: var(--section-gap-s); }
 .carta__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--space-lg); padding-bottom: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule); }
 .tabs { display: inline-flex; gap: var(--space-xs); padding: var(--space-2xs); border-radius: var(--radius-pill); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule); }
+.tabs[hidden] { display: none; }
 .tabs button { min-height: 44px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink-2); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
 .tabs button:hover { color: var(--color-ink); }
 .tabs button[aria-selected="true"] { background: var(--color-primary); color: var(--color-primary-ink); }
@@ -153,22 +230,44 @@ img, video { max-width: 100%; height: auto; display: block; }
 .menu h3 { font-size: var(--text-title); }
 .menu .price { font-family: var(--font-display); font-size: var(--text-title); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 .menu p { grid-column: 1 / -1; color: var(--color-ink-2); max-width: 52ch; }
+.carta__intro { display: grid; gap: var(--space-md); }
+.menu li.has-img { grid-template-columns: 96px minmax(0, 1fr) auto; }
+.menu li.has-img img { grid-row: span 2; width: 96px; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-well); }
+.menu li.has-img p { grid-column: 2 / -1; }
+.carta__cta { display: flex; justify-content: flex-start; padding-top: var(--space-xl); }
 .carta__empty { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-3xl); align-items: center; padding-block: var(--space-2xl); }
-.carta__empty p { font-size: var(--text-lead); color: var(--color-ink-2); max-width: 40ch; }
-.carta__empty .btn { justify-self: end; }
-@media (max-width: 60rem) { .menu { grid-template-columns: minmax(0, 1fr); } .carta__empty { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); } .carta__empty .btn { justify-self: start; } }
+.carta__kinds { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.carta__kinds li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-lg); padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.carta__kinds strong { font-family: var(--font-display); font-weight: 500; font-size: var(--text-title); line-height: 1.12; }
+.carta__kinds span { color: var(--color-muted); font-size: var(--text-sm); text-align: right; }
+.carta__empty-text { display: grid; gap: var(--space-lg); justify-items: start; }
+.carta__empty-text p { color: var(--color-ink-2); }
+@media (max-width: 60rem) { .menu { grid-template-columns: minmax(0, 1fr); } .carta__empty { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); } .menu li.has-img { grid-template-columns: 72px minmax(0, 1fr) auto; } .menu li.has-img img { width: 72px; } }
 </style>
 <section class="carta" id="carta" aria-labelledby="carta-t">
   <div class="container">
     <div class="carta__head">
-      <h2 id="carta-t">La carta de la casa</h2>
+      <div class="carta__intro">
+        <h2 id="carta-t">Una carta para despertar tus sentidos.</h2>
+        <p class="lead">Descubre nuestra propuesta gastronómica, preparada con atención al detalle y una combinación de sabores que invita a disfrutar cada momento.</p>
+      </div>
       <div class="tabs" role="tablist" aria-label="Carta" id="tabs" hidden></div>
     </div>
     <div id="menu-panel" role="tabpanel" aria-labelledby="carta-t">
       <div class="carta__empty">
-        <p><span class="fill" data-fill="carta">Aquí va la carta con precios</span> por almuerzo, cena y menú degustación.</p>
-        <a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, ¿me pueden enviar la carta de Paladar & Sentidos?">Pedir la carta por WhatsApp</a>
+        <ul class="carta__kinds">
+          <li><strong>Almuerzos</strong><span>Martes a domingo</span></li>
+          <li><strong>Cenas</strong><span>Martes a sábado</span></li>
+          <li><strong>Menú degustación</strong><span>Siete tiempos</span></li>
+        </ul>
+        <div class="carta__empty-text">
+          <p>Te compartimos la carta completa, con sus precios vigentes, directamente por WhatsApp.</p>
+          <a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo recibir la carta de Paladar &amp; Sentidos con sus precios.">Consultar nuestra carta por WhatsApp</a>
+        </div>
       </div>
+    </div>
+    <div class="carta__cta" id="carta-cta" hidden>
+      <a class="btn btn--ghost wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo recibir la carta de Paladar &amp; Sentidos con sus precios.">Consultar nuestra carta</a>
     </div>
   </div>
 </section>
@@ -186,16 +285,17 @@ img, video { max-width: 100%; height: auto; display: block; }
 <section class="split" id="cocina" aria-labelledby="cocina-t">
   <div class="container">
     <div class="split__text">
-      <h2 id="cocina-t">El arte de cocinar con alma</h2>
-      <p class="lead">Ingredientes frescos, técnica cuidada y cada plato terminado al momento, solo para tu mesa.</p>
+      <h2 id="cocina-t">El arte de crear sabores que dejan huella.</h2>
+      <p class="lead">Cada preparación nace de la pasión por la gastronomía, el cuidado de los ingredientes y la atención a cada detalle. Una experiencia que comienza en la cocina y se disfruta en tu mesa.</p>
       <ul class="facts">
         <li><span>Almuerzo</span><span>Martes a domingo<br>12:00 a 3:00 p.&#8239;m.</span></li>
         <li><span>Cena</span><span>Martes a sábado<br>6:00 a 10:00 p.&#8239;m.</span></li>
         <li><span>Menú degustación</span><span>Siete tiempos</span></li>
       </ul>
+      <a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo información y disponibilidad para reservar el menú degustación." style="justify-self:start">Reservar experiencia</a>
     </div>
     <figure class="photo">
-      <img src="chef.jpg" alt="El chef de Paladar & Sentidos sonríe en el pase de cocina con platos listos para servir" width="1000" height="1250" loading="lazy">
+      <img src="chef.webp" alt="El chef de Paladar & Sentidos sonríe en el pase de cocina con platos listos para servir" width="1000" height="1250" loading="lazy">
     </figure>
   </div>
 </section>
@@ -203,6 +303,7 @@ img, video { max-width: 100%; height: auto; display: block; }
 <style>
 .gallery { padding-top: var(--section-gap-l); }
 .gallery__head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-lg); margin-bottom: var(--space-2xl); }
+.gallery__intro { display: grid; gap: var(--space-md); }
 .rail-nav { display: flex; gap: var(--space-xs); }
 .rail-nav button { width: 48px; height: 48px; border-radius: var(--radius-pill); border: 0; background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-muted); cursor: pointer; display: grid; place-items: center; transition: box-shadow var(--dur-short) var(--ease-out); }
 .rail-nav button:hover { box-shadow: inset 0 0 0 var(--rule-hair) var(--color-ink); }
@@ -215,24 +316,27 @@ img, video { max-width: 100%; height: auto; display: block; }
 </style>
 <section class="gallery" id="galeria" aria-labelledby="galeria-t">
   <div class="container gallery__head">
-    <h2 id="galeria-t">Un festín para los sentidos</h2>
+    <div class="gallery__intro">
+      <h2 id="galeria-t">Cada detalle cuenta. Cada sabor sorprende.</h2>
+      <p class="lead">Descubre nuestra cocina, el ambiente y esos pequeños momentos que hacen especial cada visita.</p>
+    </div>
     <div class="rail-nav">
       <button type="button" data-rail="-1" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
       <button type="button" data-rail="1" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
     </div>
   </div>
   <div class="rail" id="rail" tabindex="0" aria-label="Galería de fotos">
-    <figure class="photo"><img src="g-punt-flame.jpg" alt="Sartén flameada al fuego en la cocina" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="g-cev-glass.jpg" alt="Copa fresca con hojas verdes servida en la mesa" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="g-cost-glaze.jpg" alt="Pieza glaseada recién salida del fuego" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="g-cev-woman.jpg" alt="Una comensal disfruta su cena en el salón" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="g-punt-pan.jpg" alt="El chef saltea en la sartén al momento" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="g-cost-plate.jpg" alt="El chef emplata en el pase de cocina" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="degustacion.jpg" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy"></figure>
-    <figure class="photo"><img src="g-flameado.jpg" alt="Un mesero dora un postre con soplete en la mesa" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="g-plato.jpg" alt="Plato fuerte servido con guarniciones" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="g-mesa.jpg" alt="Una comensal frente a su plato servido en el salón" width="900" height="1125" loading="lazy"></figure>
-    <figure class="photo"><img src="lampara.jpg" alt="Lámparas de mimbre con flores rojas sobre el comedor" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="g-cev-glass.webp" alt="Copa fresca con hojas verdes servida en la mesa" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="g-cost-plate.webp" alt="El chef emplata en el pase de cocina" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="g-punt-flame.webp" alt="Sartén flameada al fuego en la cocina" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="g-flameado.webp" alt="Un mesero dora un postre con soplete en la mesa" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="g-cev-woman.webp" alt="Una comensal disfruta su cena en el salón" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="lampara.webp" alt="Lámparas de mimbre con flores rojas sobre el comedor" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="degustacion.webp" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="g-punt-pan.webp" alt="El chef saltea en la sartén al momento" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="g-mesa.webp" alt="Una comensal frente a su plato servido en el salón" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="g-cost-glaze.webp" alt="Pieza glaseada recién salida del fuego" width="900" height="1125" loading="lazy" decoding="async"></figure>
+    <figure class="photo"><img src="g-plato.webp" alt="Plato fuerte servido con guarniciones" width="900" height="1125" loading="lazy" decoding="async"></figure>
   </div>
 </section>
 
@@ -242,36 +346,23 @@ img, video { max-width: 100%; height: auto; display: block; }
 .reels__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
 .reel { position: relative; margin: 0; aspect-ratio: 9 / 16; border-radius: var(--radius-card); overflow: hidden; background: var(--color-night); box-shadow: var(--shadow-card); }
 .reel video { width: 100%; height: 100%; object-fit: cover; }
-.reel__play { position: absolute; inset: 0; display: grid; place-items: center; border: 0; background: linear-gradient(to top, oklch(18% 0.018 45 / 0.55), transparent 45%); cursor: pointer; color: var(--color-night-ink); }
-.reel__play span { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 52px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-paper) 90%, transparent); color: var(--color-ink); font-weight: 500; font-size: var(--text-sm); transition: transform var(--dur-short) var(--ease-out); }
-.reel__play:hover span { transform: scale(1.04); }
-.reel__play svg { width: 18px; height: 18px; }
-.reel.is-playing .reel__play { display: none; }
+.reel__controls { position: absolute; left: var(--space-sm); right: var(--space-sm); bottom: var(--space-sm); display: flex; flex-wrap: wrap; gap: var(--space-xs); }
 @media (max-width: 60rem) { .reels__grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; } .reel { scroll-snap-align: start; } }
 </style>
 <section class="reels" id="videos" aria-labelledby="videos-t">
   <div class="container">
     <div class="reels__head">
-      <h2 id="videos-t">Mira cómo nace cada plato</h2>
-      <p class="lead">Dale play y sube el volumen: el sonido de nuestra cocina también se disfruta.</p>
+      <h2 id="videos-t">La experiencia comienza mucho antes del primer bocado.</h2>
+      <p class="lead">Descubre el talento, la técnica y los detalles que dan vida a nuestra propuesta gastronómica.</p>
     </div>
     <div class="reels__grid">
-      <figure class="reel"><video src="reel-costillas.mp4" poster="reel-costillas.jpg" preload="none" playsinline width="720" height="1280" aria-label="El chef prepara y emplata en la cocina"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: El chef prepara y emplata en la cocina"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
-      <figure class="reel"><video src="reel-graduacion.mp4" poster="reel-graduacion.jpg" preload="none" playsinline width="720" height="1280" aria-label="Una graduación celebrada en el salón"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: Una graduación celebrada en el salón"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
-      <figure class="reel"><video src="reel-ceviche.mp4" poster="reel-ceviche.jpg" preload="none" playsinline width="720" height="1280" aria-label="Una comensal disfruta su plato en el salón"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: Una comensal disfruta su plato en el salón"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
+      <figure class="reel"><video src="reel-costillas.mp4" poster="reel-costillas.webp" preload="none" muted loop playsinline width="720" height="1280" aria-label="El chef prepara y emplata en la cocina"></video><div class="reel__controls"><button class="pause sound" type="button" aria-pressed="false" data-reel-sound><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/><path class="x" d="m22 9-6 6M16 9l6 6"/></svg><span>Activar sonido</span></button><button class="pause" type="button" aria-pressed="false" data-reel-pause>Pausar</button></div></figure>
+      <figure class="reel"><video src="reel-graduacion.mp4" poster="reel-graduacion.webp" preload="none" muted loop playsinline width="720" height="1280" aria-label="Una graduación celebrada en el salón"></video><div class="reel__controls"><button class="pause sound" type="button" aria-pressed="false" data-reel-sound><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/><path class="x" d="m22 9-6 6M16 9l6 6"/></svg><span>Activar sonido</span></button><button class="pause" type="button" aria-pressed="false" data-reel-pause>Pausar</button></div></figure>
+      <figure class="reel"><video src="reel-ceviche.mp4" poster="reel-ceviche.webp" preload="none" muted loop playsinline width="720" height="1280" aria-label="Una comensal disfruta su plato en el salón"></video><div class="reel__controls"><button class="pause sound" type="button" aria-pressed="false" data-reel-sound><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path class="w" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/><path class="x" d="m22 9-6 6M16 9l6 6"/></svg><span>Activar sonido</span></button><button class="pause" type="button" aria-pressed="false" data-reel-pause>Pausar</button></div></figure>
     </div>
   </div>
 </section>
-<script>
-document.querySelectorAll('.reel').forEach((fig) => {
-  const v = fig.querySelector('video'), b = fig.querySelector('.reel__play');
-  b.addEventListener('click', () => {
-    document.querySelectorAll('.reel video').forEach((o) => { if (o !== v) o.pause(); });
-    v.muted = false; v.controls = true; fig.classList.add('is-playing'); v.play(); window.__heroMute && window.__heroMute();
-  });
-  v.addEventListener('play', () => { document.querySelectorAll('.reel video').forEach((o) => { if (o !== v) o.pause(); }); });
-});
-</script>
+
 
 <style>
 .occasions { padding-top: var(--section-gap-l); }
@@ -288,14 +379,14 @@ document.querySelectorAll('.reel').forEach((fig) => {
 <section class="occasions" id="celebraciones" aria-labelledby="celebra-t">
   <div class="container">
     <div class="occasions__head">
-      <h2 id="celebra-t">Para las noches que se celebran</h2>
-      <p class="lead">Cada fecha importante merece una mesa a la altura. Nosotros nos encargamos del resto.</p>
+      <h2 id="celebra-t">Para las noches que se celebran.</h2>
+      <p class="lead">Cada fecha importante merece una mesa a la altura. Comparte tus momentos especiales con una experiencia gastronómica que recordarás.</p>
     </div>
     <ul class="occ-grid">
-      <li class="occ"><img src="o-cumple.jpg" alt="Una invitada sonríe emocionada durante una celebración en el salón" width="900" height="1125" loading="lazy"><h3>Cumpleaños y aniversarios</h3><p>Cuéntanos qué celebras y preparamos tu mesa para la ocasión.</p><a class="btn btn--primary" href="#reservar">Reservar<span class="visually-hidden"> para cumpleaños o aniversario</span></a></li>
-      <li class="occ"><img src="o-graduacion.jpg" alt="Una graduada abraza a su padre en el salón" width="900" height="1125" loading="lazy"><h3>Graduaciones</h3><p>Una cena memorable para celebrar en familia el gran logro.</p><a class="btn btn--primary" href="#eventos">Cotizar<span class="visually-hidden"> una graduación</span></a></li>
-      <li class="occ"><img src="degustacion.jpg" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy"><h3>Menú degustación</h3><p>Siete tiempos para una noche sin prisa.</p><a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero reservar el menú degustación de siete tiempos.">Reservar<span class="visually-hidden"> el menú degustación</span></a></li>
-      <li class="occ"><img src="o-navidad.jpg" alt="Un grupo comparte la cena en una mesa del salón" width="900" height="1125" loading="lazy"><h3>Menú navideño</h3><p>Celebra en nuestro salón o llévalo a tu mesa en casa.</p><a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero cotizar el menú navideño.">Cotizar<span class="visually-hidden"> el menú navideño</span></a></li>
+      <li class="occ"><img src="o-cumple.webp" alt="Una invitada sonríe emocionada durante una celebración en el salón" width="900" height="1125" loading="lazy" decoding="async"><h3>Cumpleaños y aniversarios</h3><p>Celebra un año más de vida o de amor con una experiencia gastronómica que merece recordarse.</p><a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo información para celebrar un cumpleaños en Paladar &amp; Sentidos.">Preparar mi celebración</a></li>
+      <li class="occ"><img src="o-graduacion.webp" alt="Una graduada abraza a su padre en el salón" width="900" height="1125" loading="lazy" decoding="async"><h3>Graduaciones</h3><p>Los grandes logros merecen una celebración especial. Comparte ese orgullo con quienes más quieres.</p><a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo cotizar una celebración de graduación.">Cotizar mi graduación</a></li>
+      <li class="occ"><img src="degustacion.webp" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy" decoding="async"><h3>Menú degustación</h3><p>Siete tiempos para descubrir sabores, disfrutar sin prisa y dejarte sorprender.</p><a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo información y disponibilidad para reservar el menú degustación.">Reservar experiencia</a></li>
+      <li class="occ"><img src="o-navidad.webp" alt="Un grupo comparte la cena en una mesa del salón" width="900" height="1125" loading="lazy" decoding="async"><h3>Menú navideño</h3><p>Comparte la magia de la temporada alrededor de una mesa llena de sabor y buenos momentos.</p><a class="btn btn--primary wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo conocer las opciones del menú navideño.">Consultar menú</a></li>
     </ul>
   </div>
 </section>
@@ -305,8 +396,16 @@ document.querySelectorAll('.reel').forEach((fig) => {
 .events .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: center; }
 .events__text { display: grid; gap: var(--space-lg); }
 .events__text .lead { color: var(--color-night-muted); }
+.events__pre { color: var(--color-night-ink); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-night-rule); }
+.form-note { font-size: var(--text-sm); color: var(--color-muted); }
+.events .form-note { color: var(--color-night-muted); }
+.form-note[data-state="error"] { color: var(--color-error); font-weight: 500; }
+.events .form-note[data-state="error"] { color: oklch(80% 0.11 40); }
+.form-note[data-state="ok"] { color: var(--color-gold-deep); }
+.events .form-note[data-state="ok"] { color: var(--color-gold); }
+.field [aria-invalid="true"] { border-color: var(--color-error); box-shadow: inset 0 0 0 1px var(--color-error); }
+.events .field [aria-invalid="true"] { border-color: oklch(80% 0.11 40); box-shadow: inset 0 0 0 1px oklch(80% 0.11 40); }
 .events .photo img { aspect-ratio: 16 / 10; }
-.events .photo figcaption { color: var(--color-night-muted); }
 .quote { display: grid; gap: var(--space-md); margin-top: var(--space-lg); }
 .quote .row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-md); }
 .events .field label { color: var(--color-night-muted); }
@@ -326,26 +425,28 @@ document.querySelectorAll('.reel').forEach((fig) => {
 <section class="events" id="eventos" aria-labelledby="eventos-t">
   <div class="container">
     <div class="events__text">
-      <h2 id="eventos-t">Tu evento, cotizado en un mensaje</h2>
-      <p class="lead">Graduaciones, cenas de empresa y celebraciones privadas en el salón.</p>
+      <h2 id="eventos-t">Tu celebración merece un escenario especial.</h2>
+      <p class="lead">Reuniones corporativas, graduaciones y celebraciones privadas con gastronomía, atención personalizada y un ambiente pensado para compartir momentos memorables.</p>
+      <p class="events__pre">Cuéntanos qué estás planeando. Nuestro equipo te ayudará a preparar una propuesta a la medida de tu celebración.</p>
       <form class="quote" id="quote" novalidate>
         <div class="row2">
           <div class="field"><label for="q-type">Tipo de evento</label>
-            <select id="q-type" name="type"><option>Cumpleaños</option><option>Aniversario</option><option>Graduación</option><option>Evento de empresa</option><option>Pedida o compromiso</option><option>Otro</option></select></div>
+            <select id="q-type" name="type"><option>Cumpleaños</option><option>Aniversario</option><option>Graduación</option><option>Evento corporativo</option><option>Evento privado</option><option>Pedida o compromiso</option><option>Otro</option></select></div>
           <div class="field"><label for="q-guests">Invitados</label>
             <input id="q-guests" name="guests" type="number" inputmode="numeric" min="2" max="300" value="20"></div>
         </div>
         <div class="row2">
-          <div class="field"><label for="q-date">Fecha</label><input id="q-date" name="date" type="date"></div>
+          <div class="field"><label for="q-date">Fecha</label><input id="q-date" name="date" type="date" required aria-describedby="q-note"></div>
           <div class="field"><label for="q-shift">Horario</label>
             <select id="q-shift" name="shift"><option>Almuerzo</option><option selected>Cena</option></select></div>
         </div>
-        <div class="field"><label for="q-name">Tu nombre</label><input id="q-name" name="name" type="text" autocomplete="name"></div>
-        <a class="btn btn--gold" id="q-send" href="https://wa.me/50488218863">Pedir cotización por WhatsApp</a>
+        <div class="field"><label for="q-name">Tu nombre</label><input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-note"></div>
+        <p class="form-note" id="q-note" aria-live="polite">Al enviar, se abrirá WhatsApp con los datos de tu evento. Nuestro equipo se pondrá en contacto contigo para preparar la propuesta.</p>
+        <a class="btn btn--gold" id="q-send" href="https://wa.me/50488218863" target="_blank" rel="noopener">Cotizar mi evento por WhatsApp</a>
       </form>
     </div>
     <figure class="photo">
-      <img src="salon.jpg" alt="Comensales escuchan a un invitado durante un evento en el salón, bajo plantas colgantes" width="1800" height="1013" loading="lazy">
+      <img src="salon.webp" alt="Comensales escuchan a un invitado durante un evento en el salón, bajo plantas colgantes" width="1800" height="1013" loading="lazy">
       
     </figure>
   </div>
@@ -353,13 +454,16 @@ document.querySelectorAll('.reel').forEach((fig) => {
 
 <style>
 .reviews { padding-top: var(--section-gap); }
-.reviews .container { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); align-items: start; }
-.review-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); }
-.review blockquote { margin: 0; font-family: var(--font-display); font-size: clamp(1.5rem, 1vw + 1.1rem, 2rem); line-height: 1.2; }
+.reviews .container { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); align-items: start; }
+.review-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--space-2xl) var(--gap-columns); }
+.review { margin: 0; }
+.review blockquote { margin: 0; font-family: var(--font-display); font-size: var(--text-title); line-height: 1.2; }
 .review figcaption { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
-.reviews__head { display: grid; gap: var(--space-lg); align-content: start; }
+.reviews__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--space-md) var(--space-3xl); align-items: end; }
+.reviews__head .rating { grid-column: 2; grid-row: 1 / span 2; justify-self: end; }
+@media (max-width: 60rem) { .reviews__head { grid-template-columns: minmax(0, 1fr); } .reviews__head .rating { grid-column: auto; grid-row: auto; justify-self: start; } }
 .rating { color: var(--color-ink-2); max-width: 26ch; }
-.rating__num { display: block; font-family: var(--font-display); font-size: var(--text-display); line-height: 1; color: var(--color-ink); font-variant-numeric: lining-nums tabular-nums; }
+.rating__num { display: block; font-family: var(--font-display); font-size: var(--text-section); line-height: 1; color: var(--color-ink); font-variant-numeric: lining-nums tabular-nums; }
 .rating a { color: var(--color-gold-deep); }
 .reviews__empty { font-size: var(--text-lead); color: var(--color-ink-2); padding-top: var(--space-sm); max-width: 44ch; }
 @media (max-width: 60rem) { .reviews .container, .review-list { grid-template-columns: minmax(0, 1fr); } }
@@ -367,19 +471,22 @@ document.querySelectorAll('.reel').forEach((fig) => {
 <section class="reviews" id="resenas" aria-labelledby="resenas-t">
   <div class="container">
     <div class="reviews__head">
-      <h2 id="resenas-t">Lo que dicen quienes ya vinieron</h2>
+      <h2 id="resenas-t">Una experiencia que nuestros clientes recomiendan.</h2>
+      <p class="lead">Quienes nos visitan comparten algo más que una buena comida: se llevan momentos, sabores y experiencias que desean repetir.</p>
       <p class="rating"><span class="rating__num">4.9</span> de 5 en Google, con 61 reseñas. <a href="https://www.google.com/maps/place/?q=place_id:ChIJA_5_dABbZo8RdHKv2JKLi1k">Ver en Google Maps</a></p>
     </div>
     <div id="review-list">
-      <p class="reviews__empty"><span class="fill" data-fill="reseñas">Aquí van tres o cuatro reseñas reales</span> de Google o Facebook, con el nombre de quien la escribió.</p>
+      <p class="reviews__empty"><a href="https://www.google.com/maps/place/?q=place_id:ChIJA_5_dABbZo8RdHKv2JKLi1k">Lee las reseñas de nuestros clientes en Google Maps</a>.</p>
     </div>
   </div>
 </section>
 
 <style>
 .visit { padding-block: var(--section-gap) var(--section-gap); }
-.visit .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: start; }
+.visit__head { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
+.visit__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: start; }
 .visit__info { display: grid; gap: var(--space-xl); }
+.visit__info h3 { font-size: var(--text-title); }
 .hours { width: 100%; border-collapse: collapse; }
 .hours th, .hours td { padding: var(--space-md) 0; border-bottom: var(--rule-hair) solid var(--color-rule); text-align: left; font-weight: 400; vertical-align: top; }
 .hours th { padding-right: var(--space-lg); white-space: nowrap; }
@@ -392,18 +499,21 @@ document.querySelectorAll('.reel').forEach((fig) => {
 .contact a { text-decoration-color: color-mix(in oklab, var(--color-ink) 30%, transparent); }
 .contact a:hover { text-decoration-color: var(--color-ink); }
 .booking { background: var(--color-paper-2); border-radius: var(--radius-card); padding: var(--space-xl); display: grid; gap: var(--space-lg); }
-.booking h3 { font-size: var(--text-section); line-height: 1; }
+.booking h3 { font-size: var(--text-title); }
 .booking .row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-md); }
-.booking__note { font-size: var(--text-sm); color: var(--color-muted); }
-.booking__note[data-state="error"] { color: var(--color-error); }
 .booking .btn { width: 100%; }
-@media (max-width: 60rem) { .visit .container { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); } }
+@media (max-width: 60rem) { .visit__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); } }
 @media (max-width: 40rem) { .booking { padding: var(--space-lg); } .booking .row2 { grid-template-columns: minmax(0, 1fr); } }
 </style>
 <section class="visit" id="reservar" aria-labelledby="visita-t">
   <div class="container">
+    <div class="visit__head">
+      <h2 id="visita-t">Tu próxima experiencia comienza con una reserva.</h2>
+      <p class="lead">Elige el día, la hora y el número de personas. Nosotros nos encargamos de preparar tu mesa para recibirte.</p>
+    </div>
+    <div class="visit__grid">
     <div class="visit__info">
-      <h2 id="visita-t">Te esperamos en la 13 avenida</h2>
+      <h3>Te esperamos en la 13 avenida</h3>
       <div>
         <table class="hours">
           <caption class="visually-hidden">Horario de atención</caption>
@@ -417,9 +527,9 @@ document.querySelectorAll('.reel').forEach((fig) => {
       </div>
       <ul class="contact">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>13 avenida NO, 21102, San Pedro Sula</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurante%20Paladar%20y%20Sentidos&amp;destination_place_id=ChIJA_5_dABbZo8RdHKv2JKLi1k">Cómo llegar en Google Maps</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Restaurante%20Paladar%20y%20Sentidos&amp;destination_place_id=ChIJA_5_dABbZo8RdHKv2JKLi1k" target="_blank" rel="noopener">Cómo llegar</a></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+50488218863">Llamar al 8821-8863</a></li>
-        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12C2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg><a class="wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero hacer una consulta en Paladar & Sentidos.">Escribir por WhatsApp</a></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12C2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg><a class="wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo comunicarme con el equipo de Paladar &amp; Sentidos." target="_blank" rel="noopener">Hablar con nuestro equipo</a></li>
       </ul>
     </div>
 
@@ -432,13 +542,14 @@ document.querySelectorAll('.reel').forEach((fig) => {
           <select id="b-occasion" name="occasion"><option value="">Sin ocasión especial</option><option>Cumpleaños</option><option>Aniversario</option><option>Cena de negocios</option><option>Graduación</option></select></div>
       </div>
       <div class="row2">
-        <div class="field"><label for="b-date">Fecha</label><input id="b-date" name="date" type="date" required></div>
-        <div class="field"><label for="b-time">Hora</label><select id="b-time" name="time" disabled><option value="">Elige primero la fecha</option></select></div>
+        <div class="field"><label for="b-date">Fecha</label><input id="b-date" name="date" type="date" required aria-describedby="b-note"></div>
+        <div class="field"><label for="b-time">Hora</label><select id="b-time" name="time" required aria-describedby="b-note" disabled><option value="">Elige primero la fecha</option></select></div>
       </div>
-      <div class="field"><label for="b-name">Tu nombre</label><input id="b-name" name="name" type="text" autocomplete="name" placeholder="Para anotar la reserva"></div>
-      <p class="booking__note" id="b-note" aria-live="polite">Te confirmamos la mesa por WhatsApp.</p>
-      <a class="btn btn--primary" id="b-send" href="https://wa.me/50488218863">Enviar reserva por WhatsApp</a>
+      <div class="field"><label for="b-name">Tu nombre</label><input id="b-name" name="name" type="text" autocomplete="name" required aria-describedby="b-note" placeholder="Nombre para la reserva"></div>
+      <p class="form-note" id="b-note" aria-live="polite">Tu solicitud se enviará por WhatsApp. Nuestro equipo confirmará la disponibilidad de tu mesa.</p>
+      <a class="btn btn--primary" id="b-send" href="https://wa.me/50488218863" target="_blank" rel="noopener">Confirmar mi reserva por WhatsApp</a>
     </form>
+    </div>
   </div>
 </section>
 </main>
@@ -457,8 +568,8 @@ document.querySelectorAll('.reel').forEach((fig) => {
   <div class="container">
     <div class="footer__mark"><img src="logo.webp" alt="Paladar & Sentidos, el placer culinario" width="480" height="549" loading="lazy"></div>
     <nav class="footer__links" aria-label="Redes y contacto">
-      <a href="https://www.instagram.com/paladarysentidos/">Instagram</a>
-      <a class="wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero hacer una consulta en Paladar & Sentidos.">WhatsApp</a>
+      <a href="https://www.instagram.com/paladarysentidos/" target="_blank" rel="noopener">Instagram</a>
+      <a class="wa-link" href="https://wa.me/50488218863" data-msg="Hola, deseo comunicarme con el equipo de Paladar &amp; Sentidos." target="_blank" rel="noopener">WhatsApp</a>
       <a href="#reservar">Horarios y ubicación</a>
     </nav>
     <p class="legal">© 2026 Paladar &amp; Sentidos, San Pedro Sula, Honduras.</p>
@@ -467,10 +578,13 @@ document.querySelectorAll('.reel').forEach((fig) => {
 
 <script>
 {
-  /* ===== Contenido para llenar =====
-     CARTA: agrega platos así: { name: 'Lomito en salsa de vino', desc: 'Puré rústico y vegetales asados', price: 'L 450' }
+  /* ===== CONTENIDO PARA CARGAR =====
+     CARTA: agrega cada plato real dentro de su sección, por ejemplo:
+       { name: 'Nombre del plato', desc: 'Descripción breve', price: 'L 000', img: 'foto-del-plato.webp' }
+     · "img" es opcional: sube la foto al repositorio y escribe aquí su nombre.
+     · Mientras las tres secciones estén vacías, la página muestra la invitación a pedir la carta por WhatsApp.
      RESEÑAS: { text: 'La reseña tal como la escribieron', name: 'María L.', source: 'Google' } */
-  const MENU = { 'Almuerzo': [], 'Cena': [], 'Degustación': [] };
+  const MENU = { 'Almuerzos': [], 'Cenas': [], 'Menú degustación': [] };
   const REVIEWS = [
     { text: 'Definitivamente la mejor opción si están buscando comida gourmet y de alta cocina. La atención y el lugar es 10 de 10.', name: 'Abdul P.', source: 'Google' },
     { text: 'El chef va a tu mesa a saludar y ver cómo está todo.', name: 'Octavio G.', source: 'Google' },
@@ -498,7 +612,7 @@ document.querySelectorAll('.reel').forEach((fig) => {
     const tabs = document.getElementById('tabs'), panel = document.getElementById('menu-panel');
     const show = (i) => {
       [...tabs.children].forEach((b, j) => { b.setAttribute('aria-selected', String(i === j)); b.tabIndex = i === j ? 0 : -1; });
-      panel.innerHTML = '<ul class="menu">' + sections[i][1].map((d) => `<li><h3>${esc(d.name)}</h3><span class="price">${esc(d.price || '')}</span>${d.desc ? `<p>${esc(d.desc)}</p>` : ''}</li>`).join('') + '</ul>';
+      panel.innerHTML = '<ul class="menu">' + sections[i][1].map((d) => `<li${d.img ? ' class="has-img"' : ''}>${d.img ? `<img src="${esc(d.img)}" alt="${esc(d.name)}" width="96" height="96" loading="lazy">` : ''}<h3>${esc(d.name)}</h3><span class="price">${esc(d.price || '')}</span>${d.desc ? `<p>${esc(d.desc)}</p>` : ''}</li>`).join('') + '</ul>';
     };
     tabs.innerHTML = sections.map(([n]) => `<button type="button" role="tab">${esc(n)}</button>`).join('');
     tabs.hidden = sections.length < 2;
@@ -507,6 +621,7 @@ document.querySelectorAll('.reel').forEach((fig) => {
       b.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = (i + (e.key === 'ArrowRight' ? 1 : -1) + sections.length) % sections.length; show(n); tabs.children[n].focus(); } });
     });
     show(0);
+    document.getElementById('carta-cta').hidden = false;
   }
 
   // Reseñas
@@ -526,7 +641,7 @@ document.querySelectorAll('.reel').forEach((fig) => {
   }
 
   // Enlaces de WhatsApp con mensaje
-  document.querySelectorAll('.wa-link').forEach((a) => { a.href = WA + encodeURIComponent(a.dataset.msg); });
+  document.querySelectorAll('.wa-link').forEach((a) => { a.href = WA + encodeURIComponent(a.dataset.msg); a.target = '_blank'; a.rel = 'noopener'; });
 
   // Galería
   const rail = document.getElementById('rail');
@@ -534,74 +649,167 @@ document.querySelectorAll('.reel').forEach((fig) => {
   document.querySelectorAll('[data-rail]').forEach((b) => b.addEventListener('click', () => step(Number(b.dataset.rail))));
   rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
 
+  // Utilidades de formulario
+  const setNote = (el, text, state = '') => { el.textContent = text; el.dataset.state = state; };
+  const mark = (field, bad) => { if (bad) field.setAttribute('aria-invalid', 'true'); else field.removeAttribute('aria-invalid'); };
+  const nl = '\n';
+
   // Reserva
   const f = document.getElementById('booking');
-  const date = document.getElementById('b-date'), time = document.getElementById('b-time'), note = document.getElementById('b-note'), send = document.getElementById('b-send');
+  const date = document.getElementById('b-date'), time = document.getElementById('b-time'), note = document.getElementById('b-note'), send = document.getElementById('b-send'), bName = document.getElementById('b-name');
+  const B_NOTE = 'Tu solicitud se enviará por WhatsApp. Nuestro equipo confirmará la disponibilidad de tu mesa.';
   date.min = todayISO;
+  const maxD = new Date(`${todayISO}T12:00:00`); maxD.setDate(maxD.getDate() + 90);
+  date.max = maxD.toISOString().slice(0, 10);
   const slots = (day) => HOURS[day].flatMap(([a, b]) => { const out = []; for (let t = a; t <= b - 1; t += 0.5) out.push(t); return out; });
   const dayOf = (iso) => new Date(`${iso}T12:00:00`).getDay();
   const fill = () => {
     time.innerHTML = '';
-    if (!date.value) { time.disabled = true; time.add(new Option('Elige primero la fecha', '')); return; }
+    mark(date, false);
+    if (!date.value) { time.disabled = true; time.add(new Option('Elige primero la fecha', '')); setNote(note, B_NOTE); return; }
+    if (date.value < todayISO) { time.disabled = true; time.add(new Option('Fecha no válida', '')); mark(date, true); setNote(note, 'Esa fecha ya pasó. Elige una fecha a partir de hoy.', 'error'); return; }
     const d = dayOf(date.value);
     let list = slots(d);
     if (date.value === todayISO) list = list.filter((t) => t > nowH + 0.5);
     if (!list.length) {
       time.disabled = true;
-      time.add(new Option(d === 1 ? 'Los lunes no abrimos' : 'Sin horarios ese día', ''));
-      note.dataset.state = 'error';
-      note.textContent = d === 1 ? 'Los lunes no abrimos. Elige otro día.' : 'Ya no quedan horarios hoy. Elige otro día.';
+      time.add(new Option(d === 1 ? 'Los lunes no abrimos' : 'Sin horarios disponibles', ''));
+      mark(date, true);
+      setNote(note, d === 1 ? 'Los lunes permanecemos cerrados. Elige otro día.' : 'Ya no quedan horarios para hoy. Elige otro día.', 'error');
       return;
     }
     time.disabled = false;
-    list.forEach((t) => time.add(new Option(fmt(Math.floor(t), t % 1 ? 30 : 0), String(t))));
-    note.dataset.state = '';
-    note.textContent = 'Te confirmamos la mesa por WhatsApp.';
+    time.add(new Option('Elige la hora', ''));
+    let group = null;
+    list.forEach((t) => {
+      const label = t < 16 ? 'Almuerzo' : 'Cena';
+      if (!group || group.label !== label) { group = document.createElement('optgroup'); group.label = label; time.appendChild(group); }
+      group.appendChild(new Option(fmt(Math.floor(t), t % 1 ? 30 : 0), String(t)));
+    });
+    setNote(note, B_NOTE);
   };
-  const buildBooking = () => {
-    const p = f.people.value, o = f.occasion.value, n = f.name.value.trim();
-    let msg = `Hola, quiero reservar una mesa en Paladar & Sentidos para ${p} ${p === '1' ? 'persona' : 'personas'}`;
-    if (date.value) msg += ` el ${longDate(date.value)}`;
-    if (time.value) { const t = Number(time.value); msg += ` a las ${fmt(Math.floor(t), t % 1 ? 30 : 0)}`; }
-    msg += '.';
-    if (o) msg += ` Celebramos: ${o.toLowerCase()}.`;
-    if (n) msg += ` A nombre de ${n}.`;
-    send.href = WA + encodeURIComponent(msg);
+  const bookingMsg = () => {
+    const p = f.people.value, o = f.occasion.value, n = bName.value.trim(), t = Number(time.value);
+    const lines = ['Hola, deseo reservar una mesa en Paladar & Sentidos. Me gustaría conocer la disponibilidad.', '',
+      `• Personas: ${p}`, `• Fecha: ${longDate(date.value)}`, `• Hora: ${fmt(Math.floor(t), t % 1 ? 30 : 0)}`];
+    if (o) lines.push(`• Ocasión: ${o}`);
+    lines.push(`• Nombre: ${n}`);
+    return lines.join(nl);
   };
-  date.addEventListener('change', () => { fill(); buildBooking(); });
-  f.addEventListener('input', buildBooking);
-  f.addEventListener('submit', (e) => e.preventDefault());
-  buildBooking();
+  const validateBooking = () => {
+    const errs = [];
+    const badDate = !date.value || date.value < todayISO || time.disabled;
+    const badTime = !badDate && !time.value;
+    const badName = bName.value.trim().length < 2;
+    mark(date, badDate); mark(time, badTime); mark(bName, badName);
+    if (badDate) errs.push(date.value ? 'elige un día con horario disponible' : 'elige la fecha');
+    if (badTime) errs.push('elige la hora');
+    if (badName) errs.push('escribe tu nombre');
+    return { ok: !errs.length, errs, first: badDate ? date : badTime ? time : bName };
+  };
+  const syncBooking = () => { if (date.value >= todayISO && !time.disabled && time.value && bName.value.trim().length >= 2) send.href = WA + encodeURIComponent(bookingMsg()); };
+  send.addEventListener('click', (e) => {
+    const r = validateBooking();
+    if (!r.ok) {
+      e.preventDefault();
+      const txt = r.errs.join(', ');
+      setNote(note, `Para enviar tu solicitud, ${txt}.`, 'error');
+      r.first.focus();
+      return;
+    }
+    send.href = WA + encodeURIComponent(bookingMsg());
+    setNote(note, 'Abrimos WhatsApp con tu solicitud. Envía el mensaje para que nuestro equipo confirme la disponibilidad de tu mesa.', 'ok');
+  });
+  date.addEventListener('change', () => { fill(); syncBooking(); });
+  f.addEventListener('input', (e) => { if (e.target.getAttribute('aria-invalid') === 'true' && e.target !== date) mark(e.target, false); if (note.dataset.state === 'error' && !(date.getAttribute('aria-invalid') === 'true')) setNote(note, B_NOTE); syncBooking(); });
+  f.addEventListener('change', syncBooking);
+  f.addEventListener('submit', (e) => { e.preventDefault(); send.click(); });
 
   // Cotizador de eventos
-  const q = document.getElementById('quote'), qSend = document.getElementById('q-send');
-  document.getElementById('q-date').min = todayISO;
-  const buildQuote = () => {
-    const g = Math.max(2, Number(q.guests.value) || 0);
-    let msg = `Hola, quiero cotizar un evento en Paladar & Sentidos: ${q.type.value.toLowerCase()} para ${g} invitados`;
-    if (q.date.value) msg += `, el ${longDate(q.date.value)}`;
-    msg += `, en horario de ${q.shift.value.toLowerCase()}.`;
-    if (q.name.value.trim()) msg += ` Mi nombre es ${q.name.value.trim()}.`;
-    qSend.href = WA + encodeURIComponent(msg);
+  const q = document.getElementById('quote'), qSend = document.getElementById('q-send'), qNote = document.getElementById('q-note');
+  const Q_NOTE = qNote.textContent;
+  const qDate = document.getElementById('q-date'), qName = document.getElementById('q-name'), qGuests = document.getElementById('q-guests');
+  qDate.min = todayISO;
+  const quoteMsg = () => {
+    const g = Math.round(Number(qGuests.value));
+    const intro = q.type.value === 'Graduación' ? 'Hola, deseo cotizar una celebración de graduación.' : q.type.value === 'Evento corporativo' ? 'Hola, deseo cotizar un evento corporativo en Paladar & Sentidos.' : 'Hola, deseo cotizar un evento privado en Paladar & Sentidos.';
+    return [intro, '', `• Tipo de evento: ${q.type.value}`, `• Invitados: ${g}`, `• Fecha: ${longDate(qDate.value)}`, `• Horario: ${q.shift.value}`, `• Nombre: ${qName.value.trim()}`, '', 'Quedo atento(a) a la propuesta.'].join(nl);
   };
-  q.addEventListener('input', buildQuote);
-  q.addEventListener('change', buildQuote);
-  q.addEventListener('submit', (e) => e.preventDefault());
-  buildQuote();
+  const validateQuote = () => {
+    const g = Number(qGuests.value);
+    const badG = !Number.isFinite(g) || g < 2 || g > 300 || qGuests.value === '';
+    const badD = !qDate.value || qDate.value < todayISO;
+    const badN = qName.value.trim().length < 2;
+    mark(qGuests, badG); mark(qDate, badD); mark(qName, badN);
+    const errs = [];
+    if (badG) errs.push('indica entre 2 y 300 invitados');
+    if (badD) errs.push(qDate.value ? 'elige una fecha a partir de hoy' : 'elige la fecha');
+    if (badN) errs.push('escribe tu nombre');
+    return { ok: !errs.length, errs, first: badG ? qGuests : badD ? qDate : qName };
+  };
+  qSend.addEventListener('click', (e) => {
+    const r = validateQuote();
+    if (!r.ok) { e.preventDefault(); setNote(qNote, `Para preparar tu cotización, ${r.errs.join(', ')}.`, 'error'); r.first.focus(); return; }
+    qSend.href = WA + encodeURIComponent(quoteMsg());
+    setNote(qNote, 'Abrimos WhatsApp con los datos de tu evento. Envía el mensaje y nuestro equipo se pondrá en contacto contigo para preparar la propuesta.', 'ok');
+  });
+  const syncQuote = (e) => { if (e && e.target.getAttribute && e.target.getAttribute('aria-invalid') === 'true') mark(e.target, false); if (qNote.dataset.state === 'error') setNote(qNote, Q_NOTE); const g = Number(qGuests.value), ok = qGuests.value !== '' && g >= 2 && g <= 300 && qDate.value >= todayISO && qName.value.trim().length >= 2; if (ok) qSend.href = WA + encodeURIComponent(quoteMsg()); };
+  q.addEventListener('input', syncQuote);
+  q.addEventListener('change', syncQuote);
+  q.addEventListener('submit', (e) => { e.preventDefault(); qSend.click(); });
 
-  // Video con sonido
-  const v = document.getElementById('hero-video'), btn = document.querySelector('[data-pause]'), snd = document.querySelector('[data-sound]');
-  const setPaused = (paused) => { if (paused) v.pause(); else v.play().catch(() => {}); btn.setAttribute('aria-pressed', String(paused)); btn.textContent = paused ? 'Reproducir video' : 'Pausar video'; };
-  const setSound = (on) => { v.muted = !on; snd.setAttribute('aria-pressed', String(on)); snd.querySelector('span').textContent = on ? 'Silenciar' : 'Activar sonido'; if (on) setPaused(false); };
-  window.__heroMute = () => setSound(false);
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) setPaused(true);
-  else { v.muted = false; v.play().then(() => setSound(true)).catch(() => { v.muted = true; v.play().catch(() => {}); }); }
-  btn.addEventListener('click', () => setPaused(!v.paused));
-  snd.addEventListener('click', (e) => { e.stopPropagation(); setSound(v.muted); });
-  // Al primer toque en la página, el video de portada se escucha (si sigue a la vista)
-  let heroSeen = true; new IntersectionObserver(([en]) => { heroSeen = en.isIntersecting; if (!heroSeen && !v.muted) setSound(false); }).observe(v);
-  const firstTouch = (e) => { if (e.target.closest('.reel, [data-pause], [data-sound]')) return; if (heroSeen && v.muted && !v.paused) setSound(true); };
-  document.addEventListener('pointerdown', firstTouch, { once: true });
+  // Videos: inician en silencio; el sonido se activa solo cuando la persona lo pide
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const allVideos = [];
+  const player = (v, soundBtn, pauseBtn, labels) => {
+    const ctl = {
+      v,
+      setSound(on) {
+        if (on) allVideos.forEach((o) => { if (o !== ctl) o.setSound(false); });
+        v.muted = !on;
+        soundBtn.setAttribute('aria-pressed', String(on));
+        soundBtn.querySelector('span').textContent = on ? 'Silenciar' : 'Activar sonido';
+        if (on && v.paused) ctl.setPaused(false);
+      },
+      setPaused(paused, byUser = true) {
+        if (paused) v.pause(); else v.play().catch(() => {});
+        if (byUser) ctl.userPaused = paused;
+        pauseBtn.setAttribute('aria-pressed', String(paused));
+        pauseBtn.textContent = paused ? labels.play : labels.pause;
+      },
+      userPaused: false
+    };
+    v.muted = true;
+    soundBtn.addEventListener('click', () => ctl.setSound(v.muted));
+    pauseBtn.addEventListener('click', () => ctl.setPaused(!v.paused));
+    allVideos.push(ctl);
+    return ctl;
+  };
+  const hero = player(document.getElementById('hero-video'), document.querySelector('[data-sound]'), document.querySelector('[data-pause]'), { play: 'Reproducir video', pause: 'Pausar video' });
+  if (reduce) hero.setPaused(true);
+  new IntersectionObserver(([en]) => { if (!en.isIntersecting) { if (!hero.v.muted) hero.setSound(false); hero.v.pause(); } else if (!hero.userPaused && !reduce) hero.v.play().catch(() => {}); }, { threshold: 0.25 }).observe(hero.v);
+
+  document.querySelectorAll('.reel').forEach((fig) => {
+    const ctl = player(fig.querySelector('video'), fig.querySelector('[data-reel-sound]'), fig.querySelector('[data-reel-pause]'), { play: 'Reproducir', pause: 'Pausar' });
+    ctl.setPaused(true, false);
+    if (reduce) ctl.userPaused = true;
+    new IntersectionObserver(([en]) => {
+      if (en.isIntersecting && en.intersectionRatio >= 0.35) { if (!ctl.userPaused) ctl.setPaused(false, false); }
+      else if (!ctl.v.paused) { ctl.setPaused(true, false); if (!ctl.v.muted) ctl.setSound(false); }
+    }, { threshold: [0, 0.35] }).observe(fig);
+  });
+
+  // Menú móvil
+  const toggle = document.querySelector('.nav__toggle'), links = document.getElementById('nav-links');
+  const setMenu = (open) => { links.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', String(open)); toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú'); };
+  toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  links.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setMenu(false); toggle.focus(); } });
+  document.addEventListener('click', (e) => { if (!e.target.closest('.nav')) setMenu(false); });
+
+  // Barra inferior: se oculta cuando el formulario de reserva está a la vista
+  const dock = document.getElementById('dock');
+  new IntersectionObserver(([en]) => dock.classList.toggle('is-hidden', en.isIntersecting), { threshold: 0.15 }).observe(document.getElementById('booking'));
 
   // Carrusel en movimiento lento
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
