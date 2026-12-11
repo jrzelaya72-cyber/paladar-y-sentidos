@@ -94,6 +94,7 @@ img, video { max-width: 100%; height: auto; display: block; }
     <nav class="nav__links" aria-label="Principal">
       <a href="#carta">Carta</a>
       <a href="#galeria">Galería</a>
+      <a href="#videos">Videos</a>
       <a href="#celebraciones">Celebraciones</a>
       <a href="#eventos">Eventos</a>
       <a class="btn btn--primary" href="#reservar">Reservar</a>
@@ -181,8 +182,8 @@ img, video { max-width: 100%; height: auto; display: block; }
 <section class="split" id="cocina" aria-labelledby="cocina-t">
   <div class="container">
     <div class="split__text">
-      <h2 id="cocina-t">Recetas de casa, oficio de chef</h2>
-      <p class="lead">Tortilla del comal, carnes a la plancha y cada plato terminado al momento, antes de salir a tu mesa.</p>
+      <h2 id="cocina-t">El arte de cocinar con alma</h2>
+      <p class="lead">Ingredientes frescos, técnica cuidada y cada plato terminado al momento, solo para tu mesa.</p>
       <ul class="facts">
         <li><span>Almuerzo</span><span>martes a domingo</span></li>
         <li><span>Cena</span><span>martes a sábado</span></li>
@@ -210,22 +211,63 @@ img, video { max-width: 100%; height: auto; display: block; }
 </style>
 <section class="gallery" id="galeria" aria-labelledby="galeria-t">
   <div class="container gallery__head">
-    <h2 id="galeria-t">Lo que sale de nuestra cocina</h2>
+    <h2 id="galeria-t">Un festín para los sentidos</h2>
     <div class="rail-nav">
       <button type="button" data-rail="-1" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
       <button type="button" data-rail="1" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
     </div>
   </div>
-  <div class="rail" id="rail" tabindex="0" aria-label="Galería de platos">
-    <figure class="photo"><img src="g-plato.jpg" alt="Plato fuerte con carnes a la plancha, tomate asado y encurtidos" width="900" height="1125" loading="lazy"><figcaption>Carnes a la plancha con tomate asado.</figcaption></figure>
-    <figure class="photo"><img src="g-tortilla.jpg" alt="Tortilla de harina dorándose sobre el comal" width="900" height="1125" loading="lazy"><figcaption>Tortilla recién salida del comal.</figcaption></figure>
-    <figure class="photo"><img src="degustacion.jpg" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy"><figcaption>Tiempos del menú degustación.</figcaption></figure>
-    <figure class="photo"><img src="g-flameado.jpg" alt="Un mesero dora un postre con soplete en la mesa" width="900" height="1125" loading="lazy"><figcaption>Postre terminado con soplete en tu mesa.</figcaption></figure>
-    <figure class="photo"><img src="g-mesa.jpg" alt="Una comensal frente a su plato servido en el salón" width="900" height="1125" loading="lazy"><figcaption>Servido en el salón.</figcaption></figure>
-    <figure class="photo"><img src="lampara.jpg" alt="Lámparas de mimbre con flores rojas sobre el comedor" width="900" height="1125" loading="lazy"><figcaption>Lámparas de mimbre sobre el comedor.</figcaption></figure>
-    <figure class="photo"><img src="g-aceite.jpg" alt="Un hilo de aceite cae sobre un recipiente en la cocina" width="900" height="1125" loading="lazy"><figcaption>La cocina, antes del servicio.</figcaption></figure>
+  <div class="rail" id="rail" tabindex="0" aria-label="Galería de fotos">
+    <figure class="photo"><img src="g-punt-flame.jpg" alt="Sartén flameada al fuego en la cocina" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="g-cev-glass.jpg" alt="Copa fresca con hojas verdes servida en la mesa" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="g-cost-glaze.jpg" alt="Pieza glaseada recién salida del fuego" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="g-cev-woman.jpg" alt="Una comensal disfruta su cena en el salón" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="g-punt-pan.jpg" alt="El chef saltea en la sartén al momento" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="g-cost-plate.jpg" alt="El chef emplata en el pase de cocina" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="degustacion.jpg" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy"></figure>
+    <figure class="photo"><img src="g-flameado.jpg" alt="Un mesero dora un postre con soplete en la mesa" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="g-plato.jpg" alt="Plato fuerte servido con guarniciones" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="g-mesa.jpg" alt="Una comensal frente a su plato servido en el salón" width="900" height="1125" loading="lazy"></figure>
+    <figure class="photo"><img src="lampara.jpg" alt="Lámparas de mimbre con flores rojas sobre el comedor" width="900" height="1125" loading="lazy"></figure>
   </div>
 </section>
+
+<style>
+.reels { padding-top: var(--section-gap-l); }
+.reels__head { display: grid; gap: var(--space-md); margin-bottom: var(--space-2xl); }
+.reels__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
+.reel { position: relative; margin: 0; aspect-ratio: 9 / 16; border-radius: var(--radius-card); overflow: hidden; background: var(--color-night); box-shadow: var(--shadow-card); }
+.reel video { width: 100%; height: 100%; object-fit: cover; }
+.reel__play { position: absolute; inset: 0; display: grid; place-items: center; border: 0; background: linear-gradient(to top, oklch(18% 0.018 45 / 0.55), transparent 45%); cursor: pointer; color: var(--color-night-ink); }
+.reel__play span { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 52px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-paper) 90%, transparent); color: var(--color-ink); font-weight: 500; font-size: var(--text-sm); transition: transform var(--dur-short) var(--ease-out); }
+.reel__play:hover span { transform: scale(1.04); }
+.reel__play svg { width: 18px; height: 18px; }
+.reel.is-playing .reel__play { display: none; }
+@media (max-width: 60rem) { .reels__grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; } .reel { scroll-snap-align: start; } }
+</style>
+<section class="reels" id="videos" aria-labelledby="videos-t">
+  <div class="container">
+    <div class="reels__head">
+      <h2 id="videos-t">Mira cómo nace cada plato</h2>
+      <p class="lead">Dale play y sube el volumen: el sonido de nuestra cocina también se disfruta.</p>
+    </div>
+    <div class="reels__grid">
+      <figure class="reel"><video src="reel-costillas.mp4" poster="reel-costillas.jpg" preload="none" playsinline width="720" height="1280" aria-label="El chef prepara y emplata en la cocina"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: El chef prepara y emplata en la cocina"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
+      <figure class="reel"><video src="reel-puntas.mp4" poster="reel-puntas.jpg" preload="none" playsinline width="720" height="1280" aria-label="Un plato flameado al momento en la cocina"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: Un plato flameado al momento en la cocina"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
+      <figure class="reel"><video src="reel-ceviche.mp4" poster="reel-ceviche.jpg" preload="none" playsinline width="720" height="1280" aria-label="Una comensal disfruta su plato en el salón"></video><button class="reel__play" type="button" aria-label="Reproducir video con sonido: Una comensal disfruta su plato en el salón"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver con sonido</span></button></figure>
+    </div>
+  </div>
+</section>
+<script>
+document.querySelectorAll('.reel').forEach((fig) => {
+  const v = fig.querySelector('video'), b = fig.querySelector('.reel__play');
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.reel video').forEach((o) => { if (o !== v) o.pause(); });
+    v.muted = false; v.controls = true; fig.classList.add('is-playing'); v.play();
+  });
+  v.addEventListener('play', () => { document.querySelectorAll('.reel video').forEach((o) => { if (o !== v) o.pause(); }); });
+});
+</script>
 
 <style>
 .occasions { padding-top: var(--section-gap-l); }
@@ -301,7 +343,7 @@ img, video { max-width: 100%; height: auto; display: block; }
     </div>
     <figure class="photo">
       <img src="salon.jpg" alt="Comensales escuchan a un invitado durante un evento en el salón, bajo plantas colgantes" width="1800" height="1013" loading="lazy">
-      <figcaption>Una noche de evento en el salón.</figcaption>
+      
     </figure>
   </div>
 </section>
