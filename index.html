@@ -6,7 +6,7 @@
 <title>Paladar &amp; Sentidos</title>
 <meta name="claude:search" content="Sitio web de un restaurante gourmet en San Pedro Sula, Honduras: carta por almuerzo, cena y degustación, galería de platos, celebraciones, cotizador de eventos, reseñas y reservas por WhatsApp. Página clara en marfil, café espresso y dorado, con video de la cocina y fotos de los platos. Landing de restaurante fino, sitio de reservas.">
 <meta name="description" content="Restaurante en San Pedro Sula. Cocina auténtica con esencia gourmet, celebraciones y eventos privados. Reserva tu mesa por WhatsApp al 8821-8863.">
-<link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Hallmark · shape: Long Table (book anatomy, carta first) · genre: atmospheric · theme: Kiln, bisque colourway (picked for brand fit; client asked for a lighter page) · job: book · draw: manual
  * hero: Stage · nav: edge-aligned · footer: mast on an espresso band · imagery: photographs and video, the client's own reels (11 stills, 1 loop) · reviews: 3 real Google reviews, 4.9 from 61 (Maps, 2026-12-10) · signature: the kitchen plating in motion, a 6s loop from their reel · kiln: bisque ground, accent the logo gold, primary fill espresso
@@ -16,10 +16,10 @@
 /* Hallmark · waive 77 · the carta waits on the client's menu with prices · the section renders full rows from the MENU array once Paladar sends it */
 /* Hallmark · answered F4 · the gold fill lives only on the espresso events band, the selected carta tab is a state, not a second action */
 /* Hallmark · waive 37 · Boska swapped for Cormorant Garamond · Boska is served only by fontshare, which this host blocks; Cormorant echoes the roman capitals of their logo */
-@font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-display: swap; src: url("fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Cormorant Garamond"; font-weight: 600; font-display: swap; src: url("fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Geist"; font-weight: 400; font-display: swap; src: url("fonts/geist-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Geist"; font-weight: 500; font-display: swap; src: url("fonts/geist-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-display: swap; src: url("cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-weight: 600; font-display: swap; src: url("cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Geist"; font-weight: 400; font-display: swap; src: url("geist-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Geist"; font-weight: 500; font-display: swap; src: url("geist-latin-500-normal.woff2") format("woff2"); }
 :root {
   color-scheme: light;
   --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
@@ -90,7 +90,7 @@ img, video { max-width: 100%; height: auto; display: block; }
 </style>
 <header class="nav">
   <div class="container">
-    <a class="wordmark" href="#inicio"><span class="wordmark__badge"><img src="img/logo-icon.webp" alt="" width="40" height="39"></span>Paladar &amp; Sentidos</a>
+    <a class="wordmark" href="#inicio"><span class="wordmark__badge"><img src="logo-icon.webp" alt="" width="40" height="39"></span>Paladar &amp; Sentidos</a>
     <nav class="nav__links" aria-label="Principal">
       <a href="#carta">Carta</a>
       <a href="#galeria">Galería</a>
@@ -129,7 +129,7 @@ img, video { max-width: 100%; height: auto; display: block; }
     </div>
     <div class="hero__media">
       <figure class="photo">
-        <video id="cocina" src="img/cocina.mp4" poster="img/cocina.jpg" autoplay muted loop playsinline width="720" height="900" aria-label="El chef termina un plato fuerte en la cocina de Paladar & Sentidos"></video>
+        <video id="cocina" src="cocina.mp4" poster="cocina.jpg" autoplay muted loop playsinline width="720" height="900" aria-label="El chef termina un plato fuerte en la cocina de Paladar & Sentidos"></video>
       </figure>
       <button class="pause" type="button" aria-pressed="false" data-pause>Pausar video</button>
     </div>
@@ -190,7 +190,7 @@ img, video { max-width: 100%; height: auto; display: block; }
       </ul>
     </div>
     <figure class="photo">
-      <img src="img/chef.jpg" alt="El chef de Paladar & Sentidos sonríe en el pase de cocina con platos listos para servir" width="1000" height="1250" loading="lazy">
+      <img src="chef.jpg" alt="El chef de Paladar & Sentidos sonríe en el pase de cocina con platos listos para servir" width="1000" height="1250" loading="lazy">
     </figure>
   </div>
 </section>
@@ -217,13 +217,13 @@ img, video { max-width: 100%; height: auto; display: block; }
     </div>
   </div>
   <div class="rail" id="rail" tabindex="0" aria-label="Galería de platos">
-    <figure class="photo"><img src="img/g-plato.jpg" alt="Plato fuerte con carnes a la plancha, tomate asado y encurtidos" width="900" height="1125" loading="lazy"><figcaption>Carnes a la plancha con tomate asado.</figcaption></figure>
-    <figure class="photo"><img src="img/g-tortilla.jpg" alt="Tortilla de harina dorándose sobre el comal" width="900" height="1125" loading="lazy"><figcaption>Tortilla recién salida del comal.</figcaption></figure>
-    <figure class="photo"><img src="img/degustacion.jpg" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy"><figcaption>Tiempos del menú degustación.</figcaption></figure>
-    <figure class="photo"><img src="img/g-flameado.jpg" alt="Un mesero dora un postre con soplete en la mesa" width="900" height="1125" loading="lazy"><figcaption>Postre terminado con soplete en tu mesa.</figcaption></figure>
-    <figure class="photo"><img src="img/g-mesa.jpg" alt="Una comensal frente a su plato servido en el salón" width="900" height="1125" loading="lazy"><figcaption>Servido en el salón.</figcaption></figure>
-    <figure class="photo"><img src="img/lampara.jpg" alt="Lámparas de mimbre con flores rojas sobre el comedor" width="900" height="1125" loading="lazy"><figcaption>Lámparas de mimbre sobre el comedor.</figcaption></figure>
-    <figure class="photo"><img src="img/g-aceite.jpg" alt="Un hilo de aceite cae sobre un recipiente en la cocina" width="900" height="1125" loading="lazy"><figcaption>La cocina, antes del servicio.</figcaption></figure>
+    <figure class="photo"><img src="g-plato.jpg" alt="Plato fuerte con carnes a la plancha, tomate asado y encurtidos" width="900" height="1125" loading="lazy"><figcaption>Carnes a la plancha con tomate asado.</figcaption></figure>
+    <figure class="photo"><img src="g-tortilla.jpg" alt="Tortilla de harina dorándose sobre el comal" width="900" height="1125" loading="lazy"><figcaption>Tortilla recién salida del comal.</figcaption></figure>
+    <figure class="photo"><img src="degustacion.jpg" alt="Tiempos del menú degustación emplatados" width="1400" height="788" loading="lazy"><figcaption>Tiempos del menú degustación.</figcaption></figure>
+    <figure class="photo"><img src="g-flameado.jpg" alt="Un mesero dora un postre con soplete en la mesa" width="900" height="1125" loading="lazy"><figcaption>Postre terminado con soplete en tu mesa.</figcaption></figure>
+    <figure class="photo"><img src="g-mesa.jpg" alt="Una comensal frente a su plato servido en el salón" width="900" height="1125" loading="lazy"><figcaption>Servido en el salón.</figcaption></figure>
+    <figure class="photo"><img src="lampara.jpg" alt="Lámparas de mimbre con flores rojas sobre el comedor" width="900" height="1125" loading="lazy"><figcaption>Lámparas de mimbre sobre el comedor.</figcaption></figure>
+    <figure class="photo"><img src="g-aceite.jpg" alt="Un hilo de aceite cae sobre un recipiente en la cocina" width="900" height="1125" loading="lazy"><figcaption>La cocina, antes del servicio.</figcaption></figure>
   </div>
 </section>
 
@@ -300,7 +300,7 @@ img, video { max-width: 100%; height: auto; display: block; }
       </form>
     </div>
     <figure class="photo">
-      <img src="img/salon.jpg" alt="Comensales escuchan a un invitado durante un evento en el salón, bajo plantas colgantes" width="1800" height="1013" loading="lazy">
+      <img src="salon.jpg" alt="Comensales escuchan a un invitado durante un evento en el salón, bajo plantas colgantes" width="1800" height="1013" loading="lazy">
       <figcaption>Una noche de evento en el salón.</figcaption>
     </figure>
   </div>
@@ -405,7 +405,7 @@ img, video { max-width: 100%; height: auto; display: block; }
 </style>
 <footer class="footer">
   <div class="container">
-    <div class="footer__mark"><img src="img/logo.webp" alt="Paladar & Sentidos, el placer culinario" width="480" height="549" loading="lazy"></div>
+    <div class="footer__mark"><img src="logo.webp" alt="Paladar & Sentidos, el placer culinario" width="480" height="549" loading="lazy"></div>
     <nav class="footer__links" aria-label="Redes y contacto">
       <a href="https://www.instagram.com/paladarysentidos/">Instagram</a>
       <a class="wa-link" href="https://wa.me/50488218863" data-msg="Hola, quiero hacer una consulta en Paladar & Sentidos.">WhatsApp</a>
